@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.4.0 - 2026-12-02
+
+Requires sdk-go v2.2.0 or later (qfg-8seuf.24). Minor because the sdk-go floor
+moved.
+
+### Changed
+
+- The sdk-go requirement rises from v2.1.0 to v2.2.0, the first release that
+  reads secrets from a workspace's `secrets/` directory in the `qf1` format.
+  The provider can now serve such a secret when the process holds the keyset's
+  private key in the environment variable named after the keyset. The provider
+  has no secret-specific code: sdk-go decrypts and the provider returns the
+  value as before.
+- A value in the old `decryptWith` format no longer decrypts, the same as in
+  sdk-go v2.2.0. A read of one returns the caller's default with an error, as
+  any other failed read does.
+- No change to the provider's public API or to how reasons and error codes are
+  mapped.
+
 ## 2.3.0 - 2026-11-12
 
 Requires sdk-go v2.1.0 or later (qfg-ln7d). Minor because the sdk-go floor
