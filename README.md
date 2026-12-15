@@ -1,12 +1,12 @@
-# github.com/quonfig/openfeature-go/v2
+# github.com/quonfig/openfeature-go/v3
 
 OpenFeature provider for [Quonfig](https://quonfig.com) — wraps the
-[github.com/quonfig/sdk-go/v2](https://github.com/quonfig/sdk-go) native SDK.
+[github.com/quonfig/sdk-go/v3](https://github.com/quonfig/sdk-go) native SDK.
 
 ## Installation
 
 ```bash
-go get github.com/quonfig/openfeature-go/v2
+go get github.com/quonfig/openfeature-go/v3
 go get github.com/open-feature/go-sdk
 ```
 
@@ -14,7 +14,7 @@ go get github.com/open-feature/go-sdk
 
 ```go
 import (
-    openfeaturego "github.com/quonfig/openfeature-go/v2"
+    openfeaturego "github.com/quonfig/openfeature-go/v3"
     "github.com/open-feature/go-sdk/openfeature"
 )
 

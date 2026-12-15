@@ -5,7 +5,7 @@ import (
 	"math"
 
 	"github.com/open-feature/go-sdk/openfeature"
-	quonfig "github.com/quonfig/sdk-go/v2"
+	quonfig "github.com/quonfig/sdk-go/v3"
 )
 
 // The provider resolves through the untyped EvaluateDetails (for reason,
