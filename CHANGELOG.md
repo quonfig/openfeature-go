@@ -1,9 +1,9 @@
 # Changelog
 
-## Unreleased
+## 3.0.0 - 2026-12-15
 
 Moves to sdk-go v3 (`github.com/quonfig/sdk-go/v3` v3.0.0, qfg-8seuf.29.14).
-This is a provider major: the next release is 3.0.0 and is not tagged yet.
+This is a provider major.
 
 ### BREAKING
 
