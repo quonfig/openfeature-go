@@ -1,5 +1,29 @@
 # Changelog
 
+## Unreleased
+
+Moves to sdk-go v3 (`github.com/quonfig/sdk-go/v3` v3.0.0, qfg-8seuf.29.14).
+This is a provider major: the next release is 3.0.0 and is not tagged yet.
+
+### BREAKING
+
+- **UPGRADE: the module path is now `github.com/quonfig/openfeature-go/v3`.**
+  Run `go get github.com/quonfig/openfeature-go/v3` and change your import;
+  the package name is still `openfeaturego`.
+- **The exposed native client types now come from sdk-go v3.**
+  `GetClient()` returns `*quonfig.Client` and `Options.AdditionalOptions` takes
+  `[]quonfig.Option` from `github.com/quonfig/sdk-go/v3`, not `/v2`. Change any
+  `github.com/quonfig/sdk-go/v2` import that you use with the provider to
+  `/v3` (see sdk-go's v3.0.0 upgrade notes: `Value.DecryptWith` is removed).
+
+### Changed
+
+- sdk-go v3 drops the old `decryptWith` secrets format. A value that still
+  carries `decryptWith` is now served as its stored value instead of failing;
+  qf1 values in `secrets/` are the only secrets format. Move any remaining
+  `decryptWith` value to `secrets/` with the `qfg` CLI before upgrading.
+- No change to how reasons and error codes are mapped.
+
 ## 2.4.0 - 2026-12-02
 
 Requires sdk-go v2.2.0 or later (qfg-8seuf.24). Minor because the sdk-go floor

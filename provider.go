@@ -18,7 +18,7 @@ import (
 	"time"
 
 	"github.com/open-feature/go-sdk/openfeature"
-	quonfig "github.com/quonfig/sdk-go/v2"
+	quonfig "github.com/quonfig/sdk-go/v3"
 )
 
 // Options configures the QuonfigProvider.

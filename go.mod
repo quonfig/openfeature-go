@@ -1,10 +1,10 @@
-module github.com/quonfig/openfeature-go/v2
+module github.com/quonfig/openfeature-go/v3
 
 go 1.25.0
 
 require (
 	github.com/open-feature/go-sdk v1.18.0
-	github.com/quonfig/sdk-go/v2 v2.2.0
+	github.com/quonfig/sdk-go/v3 v3.0.0
 	github.com/stretchr/testify v1.12.1
 )
 
